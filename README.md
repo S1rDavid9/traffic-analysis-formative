@@ -19,6 +19,14 @@ The telecommunications dataset consists of 62 daily `.txt` files (approximately 
 
 ---
 
+## Demo Video
+
+A full walkthrough of the implementation, results, and design decisions is available here:
+
+[Watch on YouTube](https://youtu.be/UEOY2FkDP5Y)
+
+---
+
 ## Project Structure
 
 ```
